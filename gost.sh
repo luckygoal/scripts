@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # =========================================================
-# GOST v3 mTLS 双向认证代理一键管理脚本  v2.0
+# GOST v3 mTLS 双向认证代理一键管理脚本  v2.1
 #
 # 相比旧版修掉的问题：
 #   1. 证书检测：旧版只扫三个目录，且 acme.sh 分支有引号 bug（`-f "$d/*.key"` 永不成立）；
@@ -27,7 +27,7 @@
 
 set -e
 
-SCRIPT_VERSION="2.0"
+SCRIPT_VERSION="2.1"
 DRY_RUN="${GOST_DRY_RUN:-0}"
 
 RED="\033[0;31m"
