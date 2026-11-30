@@ -1,4 +1,5 @@
 wget -N --no-check-certificate https://raw.githubusercontent.com/luckygoal/scripts/main/gost.sh && chmod +x gost.sh && ./gost.sh
+（gost.sh v2.1：证书按域名匹配、自签证书带 SAN、新增 gost cert 子命令）
 
 
 
